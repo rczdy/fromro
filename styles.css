@@ -27,6 +27,14 @@ span {
     text-decoration: underline
 }
 
+.joke {
+    text-decoration: none;
+}
+
+.answer {
+    visibility: hidden
+}
+
 #image56 {
     border: solid;
     border-color: blue;
